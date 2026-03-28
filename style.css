@@ -19,9 +19,11 @@ body{
     justify-content: space-between;
     text-align: center;
     padding: 8px;
+    
 }
 #top{
     margin-right: 55px;
+   
 }
 #top a{
     color: white;
@@ -32,6 +34,7 @@ body{
 }
 .support:hover, .hotline:hover{
     text-decoration: underline;
+    
 }
 #space{
   margin-left: 55px;
@@ -39,20 +42,16 @@ body{
 }
 .main{
     display: flex;
-    margin: 15px;
+    margin: 27px;
     justify-content: space-between;
-    
-    
-    /*justify-content: space-between;
-    text-align: center;
-    column-gap: 80px;*/
+
 }
 .menu ul{
     display: flex;
-    column-gap: 65px;
+    column-gap: 60px;
     list-style: none;
     font-weight: 550;
-    margin-right: 60px;
+    margin-right: 55px;
     font-size: 20px;
 }
 .img {
@@ -69,7 +68,9 @@ nav{
     color: white;
     border-color: #C5A461;
     border-radius: 10px;
-    margin-right: 10px;
+    margin-right: 6px;
+    height: 50px;
+    
 }
 .booking:hover, button:hover{
    background-color:rgba(225, 227, 223, 0.838) ;
@@ -83,18 +84,18 @@ a{
     color: black;
 }
 .menu{
-    margin-right: 15px;
+    margin-right: 10px;
 }
 .future{
     text-align: center;
-    margin-top: 100px;
+    margin-top: 95px;
 }
 /*button{
     border-color: none;
 }*/
-.roll, .rolls{
+.roll, .rolls , .porttior, .case, .cases{
     font-size: 20px;
-    color: rgb(93, 102, 111);
+     color: #5D666F;
     
 }
 .headins{
@@ -108,8 +109,13 @@ a{
     font-size: 15px;
 }
 .bookings{
-    background-color: rgba(225, 227, 223, 0.838) ;}
-
+    background-color: rgba(225, 227, 223, 0.838) ;
+    height: 20px;
+    padding-left: 20px;
+    margin-left:2px ;
+   
+}
+    
 
 .workspace{
     display: flex;
@@ -121,7 +127,7 @@ a{
     height: 350px;
 }
 .valu_found{
-    margin-left: 130px;
+    margin-left: 95px;
     display: flex;
     column-gap: 40px;
    text-align: center;
@@ -139,19 +145,27 @@ background-color: rgb(254, 242, 227);
 color: rgb(197, 164, 97);
 font-size: 40px;
 /*padding-top: 50px;*/
-padding: 30px 40px 20px 40px;
-border-radius: 10px;
-
+margin-top: 5px;
+padding: 45px 45px 20px 40px;
+border-radius: 15px;
+}
+.leadings{
+    text-align: left;
+    padding-top: 20px;
+    color: black;
+    display: flex;
 }
 .inner{
     color: #5D666F;
     font-size: 25px;
-   
-    
+    padding-top: 10px;
 }
 .leading{
-    margin-left: 100px;
+    margin-left: 70px;
+    color: rgb(93, 102, 111);
+
 }
+
 .client{
     flex-direction: column;
     display: flex;
@@ -161,44 +175,326 @@ border-radius: 10px;
 .off{
     background-color: #C5A461;
     color: white;
-    /*display: flex;
-    flex-direction: column;*/
+    
    box-sizing: border-box;
    font-weight: 8000px;
-   margin-top: 150px;
+   margin-top: 170px;
    text-align: center;
   
-   padding: 30px 25px 5px 20px;
-   border-radius: 20px;
-   width: 210px;
-   height: 160px;
-   margin-left: -200px;
+   padding: 30px 25px 10px 20px;
+   border-radius: 15px;
+   width: 200px;
+   height: 165px;
+   margin-left: -130px;
 }
 .year{
   font-optical-sizing: 800px;
   font-weight: 800px;
   font-style: normal;
   font-variation-settings: "wdth" 100;
+  margin-top: 10px;
+  margin-bottom: 5px;
 }
 .pics{
     display: flex;
     flex-direction: row;
+    
 }
 .hovering{
     position: absolute;
-    margin-top: 200px;
-    height: 20px;
-    width: 20px;
+    margin-top: 410px;
+    margin-left: 80px;
    
 }
+.hovering img{
+    height: 230px;
+    width: 210px;
+
+}
+
 .bigimg {
     margin-top: 100px;
-    margin-left: 200px;
+    margin-left: 140px;
+
 }
+
+    
 .bigimg img {
     height: auto;
     width: 490px;
+    
 }
 .year{
     font-size: 40px;
+}
+.about{
+    margin-top: 190px;
+    margin-left: 50px;
+}
+.experience{
+    display: flex;
+    margin: 30px;
+    
+}
+.porttior{
+    font-size: 15px;
+    margin-top: 35px;
+}
+.us{
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+.driven{
+    font-size: 40px;
+}
+.checked{
+    margin-top: 40px;
+}
+.checked div{
+    margin-top: 15px;
+}
+.vol{
+    background-color: #C5A461;
+    height: 30px;
+    width: 30px;
+    border-radius: 10px;
+    padding: 12px 7px 3px 10px;
+    margin-right: 10px;
+}
+.sign{
+    margin-left: 50px;
+    border-left: 2px solid #EBEBEB;
+    padding-left: 50px;
+}
+.Call{
+    display: flex;
+    flex-direction: row;
+}
+.insu{
+    color: #5D666F;
+}
+.Insurance{
+    text-align: center;
+    margin-top: 100px;
+}
+.insu{
+    font-size: larger;
+    color: #5D666F;
+}
+.latest, .business{
+    font-size: 50px;
+    font-weight:420;
+    margin-bottom: 30px;
+}
+.r1 ,.r2{
+    display: flex;
+    padding: 13px;
+    column-gap: 25px;
+    
+}
+.r1 img, .r2 img{
+    width: 600px;
+    height: 200px;
+    border-radius: 15px;
+}
+.rs{
+    margin-left: 100px;
+}
+.title{
+    position: absolute;
+    color: #EBEBEB;
+    font-size: 45px;
+    margin-top: -140px;
+    margin-left: 30px;
+}
+section{
+    background-color: #F6F6F6;
+    padding-bottom: 100px;
+}
+.case{
+    padding-top: 100px;
+    margin-left: 100px;
+    margin-bottom: 10px;
+    
+}
+.business{
+    margin-left: 90px;
+    padding: 10px;
+    font-size: 40px;
+    
+}
+.buss{
+    display: flex;
+}
+.buss img{
+    height: 490px;
+    width: 490px;
+    padding-right: 20px;
+    padding-bottom: 100px;
+}
+.cases{
+    text-align: center;
+    font-family: sans-serif;
+    color: #5D666F;
+    letter-spacing: 0.3rem;
+    margin-top: 100px;
+}
+.invest{
+    font-family: "Red Hat Display", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 50px;
+  text-align: center;
+  margin-top: 20px;
+}
+.busss{
+    margin-top: 65px;
+    margin-left: 70px;
+    display: flex;
+    column-gap: 20px;
+   
+}
+ .busss img{
+    height: 490px;
+    width: 450px;
+ }
+ /*.trustedclients
+ {
+ display: grid;
+ }*/
+ .leaders{
+    margin-bottom: 200px;
+ }
+ .companies img{
+height: 34px;
+width: 129px;
+ }
+ .companies{
+    margin-left: 400px;
+    
+    margin-top: 50px;
+    column-gap: 3px;
+    display: flex;
+    
+ }
+ .companies div :hover{
+height: 36px;
+width: 135px;
+
+ }
+ .cards{
+    display: flex;
+    margin-left: 130px;
+    column-gap: 25px;
+    margin-top: 70px;
+ }
+ .card:hover{
+margin-top: -20px;
+ }
+ .cards img{
+height: 342px;
+width: 290px;
+ }
+ .names{
+    font-size: x-large;
+    text-align: center;
+    font-weight: 500;
+    margin-top: 10px;
+ }
+ .s{
+    color: #C5A461;
+    margin-top: 5px;
+ }
+ .ss img{
+    width: 1300px;
+    padding-left: 100px;
+    height: 800px;
+ }
+ .ss{
+    border-radius: 10px;
+   /* padding-bottom: 140px;*/
+
+ }
+ .fom{
+    background-color: #20282D;
+    color: #EBEBEB;
+    border-radius: 10px;
+    padding: 20px 20px;
+    display: flex;
+    justify-content: space-between;
+ }
+ /*@font-face {
+    
+    font-family: DM Sans;
+    src: url(https://fonts.google.com/selection/embed);
+ }*/
+ .news{
+  font-family: "Red Hat Display", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+  font-size: 30px;
+}
+.buttons{
+    margin: 40px 0;
+}
+
+ .latests{
+  font-family: "Red Hat Display" , sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+
+ }
+ .sinup{
+    height: 1000px;
+    width: 1000px;
+    margin-top: 100px;
+    margin-left:250px;
+    margin-bottom: 0px;
+ }
+ .fb{
+    display: flex;
+    flex-direction: column;
+    font-size: 40px;
+ }
+ .boldd{
+font-weight: 600;
+font-size: 30px
+ }
+ .services, .workwith{
+    color: #5D666F;
+ }
+ .services li{
+    list-style-type: none;
+    line-height: 2em;
+    font-size: 17px;
+ }
+ .services li:hover ,.extra:hover{
+    margin-left:10px;
+    }
+.call{
+    font-size: 18px;
+    line-height: 2em;
+}
+.footer{
+    background-color: #F6F6F6;
+    padding-top:80px;
+    display: flex;
+    justify-content: space-around;
+
+}
+.contactus{
+    margin-right: 300px;
+}
+.ourservices{
+     margin-right: 60px;
+     margin-left: -90px;
+}
+.Location{
+font-size: 17px;
+position: relative;
+top: -80px;
+left:200px;
 }
